@@ -1,0 +1,10 @@
+# Firebase service-account credentials
+secure/firebase-service-account.json
+MyAPP.API/secure/firebase-service-account.json
+
+# .NET build output
+**/bin/
+**/obj/
+
+# Visual Studio user files
+.vs/
