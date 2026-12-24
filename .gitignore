@@ -1,3 +1,4 @@
+
 # Firebase service-account credentials
 secure/firebase-service-account.json
 MyAPP.API/secure/firebase-service-account.json
@@ -8,3 +9,20 @@ MyAPP.API/secure/firebase-service-account.json
 
 # Visual Studio user files
 .vs/
+*.user
+*.suo
+
+# Development settings
+appsettings.Development.json
+appsettings.*.Development.json
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Publish output
+publish/
+artifacts/
